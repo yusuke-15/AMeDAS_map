@@ -1,0 +1,2 @@
+# AMeDAS_map
+気象庁のAPIをMAPに組み込み反映させたwebsite
