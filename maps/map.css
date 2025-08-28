@@ -1,0 +1,13 @@
+.bar{
+    position: absolute ;
+    color: black;
+    height: 50px;
+    width: 50px;
+    order: 5;
+}
+
+.leaflet-control-container{
+    height: 50px;
+    width: 50px;
+}
+

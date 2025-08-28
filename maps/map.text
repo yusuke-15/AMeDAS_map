@@ -1,0 +1,8 @@
+var com= '<h1><?=$area?></h1><h2>降水率：<?=$precipitation?><br>気　温：<?=$temperature?><br>風向き：<?=$wind_direction?><br>風　速：<?=$wind_speed?></h2>';
+        var popup = L.popup().setContent(com);
+        L.marker([36.105, 139.183]).bindPopup(popup).bindTooltip().addTo(map);
+        
+
+        
+    // var popup2 = L.popup().setContent("桜区役所です");
+    // L.marker([35.8561, 139.6098]).bindPopup(popup2).bindTooltip("桜区役所").addTo(map);
